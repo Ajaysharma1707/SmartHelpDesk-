@@ -1,0 +1,91 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      globalcors:
+        add-to-simple-url-handler-mapping: true
+        corsConfigurations:
+          '[/**]':
+            allowedOriginPatterns: "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+              - PATCH
+            allowedHeaders: "*"
+            allowCredentials: true
+            maxAge: 3600
+      routes:
+        - id: auth-service
+          uri: lb://auth-service
+          predicates:
+            - Path=/api/auth/**
+          filters:
+            - RewritePath=/api/auth/(?<segment>.*), /api/auth/${segment}
+
+        - id: user-service-tickets
+          uri: lb://user-service
+          predicates:
+            - Path=/api/tickets/**
+
+        - id: user-service-summarize
+          uri: lb://user-service
+          predicates:
+            - Path=/api/summarize/**
+
+        - id: user-service-users
+          uri: lb://user-service
+          predicates:
+            - Path=/api/users/**
+
+        - id: user-service-articles
+          uri: lb://user-service
+          predicates:
+            - Path=/api/articles/**
+
+        - id: user-service-kb-articles
+          uri: lb://user-service
+          predicates:
+            - Path=/api/knowledge-base/articles/**
+
+        - id: admin-users-alias
+          uri: lb://auth-service
+          predicates:
+            - Path=/api/admin/users/**
+          filters:
+            - RewritePath=/api/admin/users(?<segment>/?.*), /api/auth/users${segment}
+
+        - id: user-service-audit-logs
+          uri: lb://user-service
+          predicates:
+            - Path=/api/audit-logs/**
+
+        - id: admin-audit-logs-alias
+          uri: lb://user-service
+          predicates:
+            - Path=/api/admin/audit-logs/**
+          filters:
+            - RewritePath=/api/admin/audit-logs(?<segment>/?.*), /api/audit-logs${segment}
+
+        - id: user-service-admin
+          uri: lb://user-service
+          predicates:
+            - Path=/api/admin/**
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.security: INFO

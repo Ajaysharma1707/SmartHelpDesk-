@@ -1,0 +1,65 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: user-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/microservices_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: Ajay@2007
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      connection-timeout: 30000
+      maximum-pool-size: 5
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+  flyway:
+    enabled: false
+
+  # ─── Multipart / File Upload ────────────────────────────────────────────────
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 5MB
+      max-request-size: 25MB
+
+jwt:
+  secret: SmartHelpdeskSecretKeyForJWT2025VeryLongSecureKey!@#
+  expirationMs: 86400000
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    ip-address: 127.0.0.1
+
+logging:
+  level:
+    com.example.user: DEBUG
+    org.springframework.security: WARN
+
+# ─── Ticket Attachment Storage ──────────────────────────────────────────────
+app:
+  upload:
+    dir: uploads/ticket-attachments
+    max-photos-per-ticket: 5
+
+# ─── AI Summarization (Groq - free OpenAI-compatible API) ───────────────────
+openai:
+  api:
+    key: ${GROQ_API_KEY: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}
+    url: https://api.groq.com/openai/v1/chat/completions
+    model: openai/gpt-oss-20b
+
+

@@ -1,0 +1,10 @@
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\AdminSeeder.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\AuthApplication.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\AuthController.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\config\SecurityConfig.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\dto\AuthResponse.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\dto\LoginRequest.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\dto\RegisterRequest.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\model\User.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\repository\UserRepository.java
+C:\Users\ajayo\OneDrive\Desktop\SmartHelpDesk\backend\auth-service\src\main\java\com\example\auth\security\JwtUtils.java

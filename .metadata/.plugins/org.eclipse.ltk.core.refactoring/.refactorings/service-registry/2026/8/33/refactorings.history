@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;service-registry&apos;&#x0D;&#x0A;- Original project: &apos;service-registry&apos;&#x0D;&#x0A;- Original element: &apos;service-registry/src/main/java/serviceregistry&apos;" description="Delete element" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;serviceregistry" elements="1" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1786523418841" subPackages="false" version="1.0"/>
+</session>

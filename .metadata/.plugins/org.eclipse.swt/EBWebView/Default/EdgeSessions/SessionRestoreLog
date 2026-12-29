@@ -1,0 +1,27 @@
+{"logTime": "0812/053853", "session": "START"}
+{"logTime": "0812/054030", "session": "END"}
+{"logTime": "0812/055622", "session": "START"}
+{"logTime": "0812/060152", "session": "END"}
+{"logTime": "0812/062126", "session": "START"}
+{"logTime": "0812/092258", "session": "END"}
+{"logTime": "0813/080534", "session": "START"}
+{"logTime": "0813/083502", "session": "END"}
+{"logTime": "0814/044828", "session": "START"}
+{"logTime": "0814/044921", "session": "END"}
+{"logTime": "0814/045545", "session": "START"}
+{"logTime": "0814/082055", "session": "END"}
+{"logTime": "0922/040445", "session": "START"}
+{"logTime": "0922/040445", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "0922/042137", "session": "END"}
+{"logTime": "1130/045730", "session": "START"}
+{"logTime": "1130/045730", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1130/054225", "session": "END"}
+{"logTime": "1130/055030", "session": "START"}
+{"logTime": "1130/055030", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1130/055034", "session": "END"}
+{"logTime": "1130/055358", "session": "START"}
+{"logTime": "1130/055358", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1130/055411", "session": "END"}
+{"logTime": "1130/055732", "session": "START"}
+{"logTime": "1130/055732", "level": "INFO", "location": "chrome\\browser\\sessions\\session_service_log.cc:326 EdgeLogSessionServiceMessage", "message": "SessionServiceEvent: kStart - {\r\n   \"crashed\": false,\r\n   \"type\": 0\r\n}\r\n"}
+{"logTime": "1130/103654", "session": "END"}

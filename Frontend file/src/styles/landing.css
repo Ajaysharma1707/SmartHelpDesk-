@@ -1,0 +1,244 @@
+/* ==========================================================================
+   SMART HELPDESK — SCOPED LANDING PAGE DESIGN SYSTEM
+   Theme Directions:
+     - Option A: theme-warm-light (Default)
+     - Option B: theme-dark
+     - Option C: theme-accessible
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   OPTION A: WARM LIGHT (Default)
+   Warm off-white, soft white surfaces, deep charcoal text, warm stone borders, deep navy primary
+   -------------------------------------------------------------------------- */
+.landing-page,
+.landing-page.theme-warm-light {
+  --lp-bg: #FAF8F5;
+  --lp-bg-subtle: #F3EFEA;
+  --lp-surface: #FFFFFF;
+  --lp-surface-hover: #FDFCFB;
+  --lp-surface-subtle: #F6F3ED;
+  --lp-text: #1C1917;
+  --lp-text-secondary: #57534E;
+  --lp-text-muted: #78716C;
+  --lp-border: #E7E5E4;
+  --lp-border-subtle: #F0EEEA;
+  --lp-primary: #1E3A8A;
+  --lp-primary-hover: #172554;
+  --lp-primary-text: #FFFFFF;
+  --lp-secondary-btn-bg: #FFFFFF;
+  --lp-secondary-btn-hover: #F5F2EC;
+  --lp-secondary-btn-border: #D6D3CD;
+  --lp-secondary-btn-text: #1C1917;
+  --lp-accent: #0D9488;
+  --lp-accent-subtle: #CCFBF1;
+  --lp-accent-text: #0F766E;
+  --lp-badge-bg: #F5F2EC;
+  --lp-badge-text: #78716C;
+  --lp-badge-border: #E5E0D8;
+  --lp-preview-bar: #F3EFEA;
+  --lp-preview-dot: #D6D3CD;
+  --lp-shadow-sm: 0 1px 2px rgba(44, 38, 34, 0.04), 0 1px 3px rgba(44, 38, 34, 0.06);
+  --lp-shadow-md: 0 4px 12px rgba(44, 38, 34, 0.06), 0 1px 3px rgba(44, 38, 34, 0.04);
+  --lp-focus-ring: rgba(30, 58, 138, 0.4);
+  --lp-nav-bg: rgba(250, 248, 245, 0.88);
+}
+
+/* --------------------------------------------------------------------------
+   OPTION B: PROFESSIONAL DARK
+   Midnight slate, elevated slate surfaces, crisp soft-white typography, clear borders
+   -------------------------------------------------------------------------- */
+.landing-page.theme-dark {
+  --lp-bg: #0B1120;
+  --lp-bg-subtle: #0F172A;
+  --lp-surface: #1E293B;
+  --lp-surface-hover: #24344D;
+  --lp-surface-subtle: #162235;
+  --lp-text: #F8FAFC;
+  --lp-text-secondary: #94A3B8;
+  --lp-text-muted: #64748B;
+  --lp-border: #334155;
+  --lp-border-subtle: #1E293B;
+  --lp-primary: #3B82F6;
+  --lp-primary-hover: #2563EB;
+  --lp-primary-text: #FFFFFF;
+  --lp-secondary-btn-bg: #1E293B;
+  --lp-secondary-btn-hover: #24344D;
+  --lp-secondary-btn-border: #475569;
+  --lp-secondary-btn-text: #F8FAFC;
+  --lp-accent: #38BDF8;
+  --lp-accent-subtle: rgba(56, 189, 248, 0.15);
+  --lp-accent-text: #38BDF8;
+  --lp-badge-bg: #1E293B;
+  --lp-badge-text: #94A3B8;
+  --lp-badge-border: #334155;
+  --lp-preview-bar: #162033;
+  --lp-preview-dot: #475569;
+  --lp-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --lp-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --lp-focus-ring: rgba(59, 130, 246, 0.5);
+  --lp-nav-bg: rgba(11, 17, 32, 0.88);
+}
+
+/* --------------------------------------------------------------------------
+   OPTION C: ACCESSIBLE HIGH-CONTRAST
+   High WCAG AAA contrast, clear thick borders, high-visibility focus states
+   -------------------------------------------------------------------------- */
+.landing-page.theme-accessible {
+  --lp-bg: #FFFFFF;
+  --lp-bg-subtle: #F8FAFC;
+  --lp-surface: #FFFFFF;
+  --lp-surface-hover: #F1F5F9;
+  --lp-surface-subtle: #F8FAFC;
+  --lp-text: #000000;
+  --lp-text-secondary: #1E293B;
+  --lp-text-muted: #334155;
+  --lp-border: #000000;
+  --lp-border-subtle: #475569;
+  --lp-primary: #000000;
+  --lp-primary-hover: #1E293B;
+  --lp-primary-text: #FFFFFF;
+  --lp-secondary-btn-bg: #FFFFFF;
+  --lp-secondary-btn-hover: #F1F5F9;
+  --lp-secondary-btn-border: #000000;
+  --lp-secondary-btn-text: #000000;
+  --lp-accent: #0284C7;
+  --lp-accent-subtle: #E0F2FE;
+  --lp-accent-text: #0369A1;
+  --lp-badge-bg: #FFFFFF;
+  --lp-badge-text: #000000;
+  --lp-badge-border: #000000;
+  --lp-preview-bar: #F1F5F9;
+  --lp-preview-dot: #000000;
+  --lp-shadow-sm: none;
+  --lp-shadow-md: none;
+  --lp-focus-ring: #000000;
+  --lp-nav-bg: rgba(255, 255, 255, 0.95);
+}
+
+/* --------------------------------------------------------------------------
+   SCOPED BASE, SECTION SPACING & CONTAINER
+   -------------------------------------------------------------------------- */
+.landing-page {
+  background-color: var(--lp-bg);
+  color: var(--lp-text);
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+.landing-page .lp-container {
+  width: min(calc(100% - 48px), 1140px);
+  margin-inline: auto;
+}
+
+.landing-page section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+@media (min-width: 768px) {
+  .landing-page section {
+    padding-top: 140px;
+    padding-bottom: 140px;
+  }
+}
+
+.landing-page h1,
+.landing-page h2 {
+  text-align: center;
+}
+
+.landing-page p {
+  line-height: 1.75;
+}
+
+/* --------------------------------------------------------------------------
+   SCOPED BUTTONS & INTERACTION
+   -------------------------------------------------------------------------- */
+.landing-page .lp-btn-primary {
+  background-color: var(--lp-primary);
+  color: var(--lp-primary-text);
+  min-height: 48px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 15.5px;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.landing-page .lp-btn-primary:hover {
+  background-color: var(--lp-primary-hover);
+}
+
+.landing-page .lp-btn-primary:focus-visible {
+  outline: 3px solid var(--lp-focus-ring) !important;
+  outline-offset: 3px !important;
+}
+
+.landing-page .lp-btn-secondary {
+  background-color: var(--lp-secondary-btn-bg);
+  color: var(--lp-secondary-btn-text);
+  border: 1px solid var(--lp-secondary-btn-border);
+  min-height: 48px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 15.5px;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.landing-page .lp-btn-secondary:hover {
+  background-color: var(--lp-secondary-btn-hover);
+}
+
+.landing-page .lp-btn-secondary:focus-visible {
+  outline: 3px solid var(--lp-focus-ring) !important;
+  outline-offset: 3px !important;
+}
+
+/* --------------------------------------------------------------------------
+   SCOPED CARD & COMPONENT STYLES
+   -------------------------------------------------------------------------- */
+.landing-page .lp-card {
+  background-color: var(--lp-surface);
+  border: 1px solid var(--lp-border);
+  border-radius: 12px;
+  box-shadow: var(--lp-shadow-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.landing-page .lp-card:hover {
+  border-color: var(--lp-text-muted);
+}
+
+.landing-page .lp-card-subtle {
+  background-color: var(--lp-surface-subtle);
+  border: 1px solid var(--lp-border);
+  border-radius: 12px;
+}
+
+/* Scoped Focus Visibility */
+.landing-page :focus-visible {
+  outline: 3px solid var(--lp-focus-ring) !important;
+  outline-offset: 3px !important;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .landing-page * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
